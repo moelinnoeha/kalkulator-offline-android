@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="5">
+
+    <!-- Row 1: C, DEL, %, ÷ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:weightSum="4">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnClear"
+            style="@style/CalcButton.Clear"
+            android:contentDescription="@string/cd_clear"
+            android:text="@string/btn_clear" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDelete"
+            style="@style/CalcButton.Function"
+            android:contentDescription="@string/cd_delete"
+            android:text="@string/btn_delete" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPercent"
+            style="@style/CalcButton.Function"
+            android:contentDescription="@string/cd_percent"
+            android:text="@string/btn_percent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDivide"
+            style="@style/CalcButton.Operator"
+            android:contentDescription="@string/cd_divide"
+            android:text="@string/btn_divide" />
+    </LinearLayout>
+
+    <!-- Row 2: 7, 8, 9, × -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:weightSum="4">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn7"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_7" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn8"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_8" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn9"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_9" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMultiply"
+            style="@style/CalcButton.Operator"
+            android:contentDescription="@string/cd_multiply"
+            android:text="@string/btn_multiply" />
+    </LinearLayout>
+
+    <!-- Row 3: 4, 5, 6, − -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:weightSum="4">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn4"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_4" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn5"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_5" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn6"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_6" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubtract"
+            style="@style/CalcButton.Operator"
+            android:contentDescription="@string/cd_subtract"
+            android:text="@string/btn_subtract" />
+    </LinearLayout>
+
+    <!-- Row 4: 1, 2, 3, + -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:weightSum="4">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn1"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn2"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_2" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn3"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_3" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdd"
+            style="@style/CalcButton.Operator"
+            android:contentDescription="@string/cd_add"
+            android:text="@string/btn_add" />
+    </LinearLayout>
+
+    <!-- Row 5: +/-, 0, ., = -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:weightSum="4">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSign"
+            style="@style/CalcButton.Function"
+            android:contentDescription="@string/cd_sign"
+            android:text="@string/btn_sign" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn0"
+            style="@style/CalcButton.Number"
+            android:text="@string/btn_0" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDecimal"
+            style="@style/CalcButton.Number"
+            android:contentDescription="@string/cd_decimal"
+            android:text="@string/btn_decimal" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEquals"
+            style="@style/CalcButton.Equals"
+            android:contentDescription="@string/cd_equals"
+            android:text="@string/btn_equals" />
+    </LinearLayout>
+
+</LinearLayout>

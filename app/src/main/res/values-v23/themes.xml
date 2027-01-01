@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KalkulatorSimpel" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/calc_btn_equals_bg</item>
+        <item name="colorOnPrimary">@color/calc_btn_equals_text</item>
+        <item name="colorSecondary">@color/calc_btn_operator_bg</item>
+        <item name="colorOnSecondary">@color/calc_btn_operator_text</item>
+        <item name="android:windowBackground">@color/calc_background</item>
+        <item name="android:statusBarColor">@color/calc_background</item>
+        <item name="android:navigationBarColor">@color/calc_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

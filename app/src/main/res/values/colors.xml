@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calc_background">#F4F6F9</color>
+    <color name="calc_display_background">#F4F6F9</color>
+    <color name="calc_divider">#DCE2EA</color>
+
+    <color name="calc_expression_text">#64748B</color>
+    <color name="calc_result_text">#0F172A</color>
+    <color name="calc_error_text">#DC2626</color>
+
+    <color name="calc_btn_number_bg">#FFFFFF</color>
+    <color name="calc_btn_number_text">#0F172A</color>
+    <color name="calc_btn_number_stroke">#E2E8F0</color>
+    <color name="calc_btn_number_ripple">#1A0F172A</color>
+
+    <color name="calc_btn_function_bg">#E2E8F0</color>
+    <color name="calc_btn_function_text">#1E293B</color>
+    <color name="calc_btn_clear_text">#DC2626</color>
+    <color name="calc_btn_function_ripple">#220F172A</color>
+
+    <color name="calc_btn_operator_bg">#DBEAFE</color>
+    <color name="calc_btn_operator_text">#1D4ED8</color>
+    <color name="calc_btn_operator_ripple">#261D4ED8</color>
+
+    <color name="calc_btn_equals_bg">#2563EB</color>
+    <color name="calc_btn_equals_text">#FFFFFF</color>
+    <color name="calc_btn_equals_ripple">#33FFFFFF</color>
+
+    <color name="ic_launcher_background">#2563EB</color>
+</resources>

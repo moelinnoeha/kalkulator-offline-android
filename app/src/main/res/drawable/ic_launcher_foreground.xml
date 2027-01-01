@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist calculator symbols (+, −, ×, =) in a 2x2 grid inside safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,36h16v4H34zM40,30h4v16h-4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,36h16v4H58z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36.3,62.3l2.8,-2.8L42,62.4l2.9,-2.9l2.8,2.8L44.8,65.2l2.9,2.9l-2.8,2.8L42,68l-2.9,2.9l-2.8,-2.8l2.9,-2.9z" />
+    <path
+        android:fillColor="#BFDBFE"
+        android:pathData="M56,57h20c2.2,0 4,1.8 4,4v12c0,2.2 -1.8,4 -4,4H56c-2.2,0 -4,-1.8 -4,-4V61c0,-2.2 1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M59,63h14v3H59zM59,68.5h14v3H59z" />
+</vector>

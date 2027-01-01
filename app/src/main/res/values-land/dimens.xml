@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="calc_screen_padding">8dp</dimen>
+    <dimen name="calc_display_padding_horizontal">12dp</dimen>
+    <dimen name="calc_display_padding_vertical">8dp</dimen>
+    <dimen name="calc_expression_text_size">16sp</dimen>
+    <dimen name="calc_result_text_max_size">44sp</dimen>
+    <dimen name="calc_result_text_min_size">18sp</dimen>
+    <dimen name="calc_button_margin">4dp</dimen>
+    <dimen name="calc_button_corner_radius">16dp</dimen>
+    <dimen name="calc_button_text_size">22sp</dimen>
+    <dimen name="calc_button_operator_text_size">24sp</dimen>
+    <dimen name="calc_button_function_text_size">18sp</dimen>
+</resources>
